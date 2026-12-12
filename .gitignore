@@ -5,6 +5,8 @@ dist/
 remote-cli
 remote-cli-server
 client
+client-musl
+client-musl-*
 .notebook_identity.json
 .python-version
 
